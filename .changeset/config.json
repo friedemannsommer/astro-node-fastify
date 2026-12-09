@@ -3,6 +3,7 @@
     "baseBranch": "main",
     "changelog": ["@changesets/changelog-github", { "repo": "friedemannsommer/astro-node-fastify" }],
     "commit": false,
+    "format": false,
     "ignore": [
         "astro-asset-compression-base",
         "astro-404-custom-error-page",

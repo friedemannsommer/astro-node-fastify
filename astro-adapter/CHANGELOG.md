@@ -1,5 +1,13 @@
 # astro-node-fastify
 
+## 0.10.3
+
+### Patch Changes
+
+- [`5ee95d1`](https://github.com/friedemannsommer/astro-node-fastify/commit/5ee95d178bc873863471e94c2cdeccc61b84d031) Thanks [@friedemannsommer](https://github.com/friedemannsommer)! - Updated Fastify/static to [v11](https://github.com/fastify/fastify-static/releases/tag/v11.0.0)
+
+- [`5ee95d1`](https://github.com/friedemannsommer/astro-node-fastify/commit/5ee95d178bc873863471e94c2cdeccc61b84d031) Thanks [@friedemannsommer](https://github.com/friedemannsommer)! - Updated Astro peer range to use v7.4.x
+
 ## 0.10.2
 
 ### Patch Changes

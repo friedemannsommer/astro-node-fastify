@@ -59,7 +59,7 @@
     "main": "./dist/index.mjs",
     "name": "astro-node-fastify",
     "peerDependencies": {
-        "astro": "~7.4.7"
+        "astro": "~7.4.7 || ~7.5.0"
     },
     "publishConfig": {
         "access": "public",
